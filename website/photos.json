@@ -391,6 +391,34 @@
             "capture_date": "2026-12-02",
             "time": "07:56:21",
             "src": "photos/wall4/20261202_075621.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-12-04",
+            "capture_date": "2026-12-04",
+            "time": "16:20:35",
+            "src": "photos/wall1/20261204_162035.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-12-04",
+            "capture_date": "2026-12-04",
+            "time": "16:20:49",
+            "src": "photos/wall2/20261204_162049.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-12-04",
+            "capture_date": "2026-12-04",
+            "time": "16:21:02",
+            "src": "photos/wall3/20261204_162102.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-12-04",
+            "capture_date": "2026-12-04",
+            "time": "16:21:21",
+            "src": "photos/wall4/20261204_162121.jpg"
         }
     ]
 }
