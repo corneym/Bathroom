@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bathroom Renovation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bathroom Renovation</h1>
+        <p>A photographic record of renovation progress</p>
+    </header>
+
+    <main>
+
+		<nav class="view-navigation">
+		    <button id="daily-view" class="active">Daily progress</button>
+		    <button id="wall-view">By wall</button>
+			<button id="compare-view">Compare</button>		</nav>
+
+		<section id="wall-navigation" class="view-navigation" hidden>
+		    <button data-wall="1" class="active">Wall 1</button>
+		    <button data-wall="2">Wall 2</button>
+		    <button data-wall="3">Wall 3</button>
+		    <button data-wall="4">Wall 4</button>
+		</section>
+
+        <section class="date-navigation">
+            <button id="first-day" title="First day">|&lt;</button>
+            <button id="previous-day" title="Previous day">&lt;</button>
+
+            <select id="date-select" aria-label="Select date"></select>
+
+            <button id="next-day" title="Next day">&gt;</button>
+            <button id="latest-day" title="Latest day">&gt;|</button>
+        </section>
+
+		<section id="slideshow-controls"
+		         class="slideshow-controls" hidden>
+
+		    <button id="play-slideshow">▶ Play</button>
+
+		    <button id="stop-slideshow">■ Stop</button>
+
+		    <select id="slideshow-speed" aria-label="Slideshow speed">
+		        <option value="500">0.5 seconds</option>
+		        <option value="1000" selected>1 second</option>
+		        <option value="2000">2 seconds</option>
+		        <option value="3000">3 seconds</option>
+		        <option value="5000">5 seconds</option>
+		    </select>
+
+		    <label>
+		        <input type="checkbox" id="slideshow-loop">
+		        Loop
+		    </label>
+
+		</section>
+		
+        <p id="progress-status" role="status"></p>
+
+        <section class="photo-grid" id="photo-grid">
+
+            <article class="wall portrait">
+                <h2>Wall 1</h2>
+                <div id="wall1"></div>
+            </article>
+
+            <article class="wall landscape">
+                <h2>Wall 2</h2>
+                <div id="wall2"></div>
+            </article>
+
+            <article class="wall portrait">
+                <h2>Wall 3</h2>
+                <div id="wall3"></div>
+            </article>
+
+            <article class="wall landscape">
+                <h2>Wall 4</h2>
+                <div id="wall4"></div>
+            </article>
+
+        </section>
+		<section id="comparison-view" hidden>
+
+		    <div class="comparison-grid">
+
+		        <article class="comparison-panel">
+
+		            <h2>Before</h2>
+
+		            <select id="before-date"
+		                    aria-label="Before date">
+		            </select>
+
+		            <div id="before-photo"></div>
+
+		        </article>
+
+		        <article class="comparison-panel">
+
+		            <h2>After</h2>
+
+		            <select id="after-date"
+		                    aria-label="After date">
+		            </select>
+
+		            <div id="after-photo"></div>
+
+		        </article>
+
+		    </div>
+
+		    <p id="comparison-status" role="status"></p>
+
+		</section>
+    </main>
+
+    <footer>
+        Bathroom Renovation &middot; decanoic.net
+    </footer>
+
+</body>
+</html>

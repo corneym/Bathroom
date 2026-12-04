@@ -1,0 +1,396 @@
+{
+    "photos": [
+        {
+            "wall": 1,
+            "date": "2026-11-10",
+            "capture_date": "2026-11-10",
+            "time": "16:52:12",
+            "src": "photos/wall1/20261110_165212.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-10",
+            "capture_date": "2026-11-10",
+            "time": "16:51:57",
+            "src": "photos/wall2/20261110_165157.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-10",
+            "capture_date": "2026-11-10",
+            "time": "16:51:34",
+            "src": "photos/wall3/20261110_165134.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-10",
+            "capture_date": "2026-11-10",
+            "time": "16:52:04",
+            "src": "photos/wall4/20261110_165204.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-11",
+            "capture_date": "2026-11-11",
+            "time": "17:06:53",
+            "src": "photos/wall1/20261111_170653.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-11",
+            "capture_date": "2026-11-11",
+            "time": "17:07:28",
+            "src": "photos/wall2/20261111_170728.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-11",
+            "capture_date": "2026-11-11",
+            "time": "17:07:16",
+            "src": "photos/wall3/20261111_170716.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-11",
+            "capture_date": "2026-11-11",
+            "time": "17:07:52",
+            "src": "photos/wall4/20261111_170752.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-12",
+            "capture_date": "2026-11-12",
+            "time": "16:27:05",
+            "src": "photos/wall1/20261112_162705.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-12",
+            "capture_date": "2026-11-12",
+            "time": "16:26:34",
+            "src": "photos/wall2/20261112_162634.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-12",
+            "capture_date": "2026-11-12",
+            "time": "16:26:39",
+            "src": "photos/wall3/20261112_162639.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-12",
+            "capture_date": "2026-11-12",
+            "time": "16:26:51",
+            "src": "photos/wall4/20261112_162651.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-13",
+            "capture_date": "2026-11-13",
+            "time": "11:12:04",
+            "src": "photos/wall1/20261113_111204.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-13",
+            "capture_date": "2026-11-13",
+            "time": "11:12:47",
+            "src": "photos/wall2/20261113_111247.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-13",
+            "capture_date": "2026-11-13",
+            "time": "11:13:08",
+            "src": "photos/wall3/20261113_111308.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-13",
+            "capture_date": "2026-11-13",
+            "time": "11:11:11",
+            "src": "photos/wall4/20261113_111111.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-15",
+            "capture_date": "2026-11-15",
+            "time": "11:19:45",
+            "src": "photos/wall1/20261115_111945.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-15",
+            "capture_date": "2026-11-15",
+            "time": "11:20:03",
+            "src": "photos/wall2/20261115_112003.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-15",
+            "capture_date": "2026-11-15",
+            "time": "11:20:16",
+            "src": "photos/wall3/20261115_112016.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-15",
+            "capture_date": "2026-11-15",
+            "time": "11:20:29",
+            "src": "photos/wall4/20261115_112029.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-17",
+            "capture_date": "2026-11-17",
+            "time": "16:03:43",
+            "src": "photos/wall1/20261117_160343.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-17",
+            "capture_date": "2026-11-17",
+            "time": "16:03:59",
+            "src": "photos/wall2/20261117_160359.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-17",
+            "capture_date": "2026-11-17",
+            "time": "16:04:09",
+            "src": "photos/wall3/20261117_160409.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-17",
+            "capture_date": "2026-11-17",
+            "time": "16:04:30",
+            "src": "photos/wall4/20261117_160430.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-18",
+            "capture_date": "2026-11-18",
+            "time": "17:10:57",
+            "src": "photos/wall1/20261118_171057.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-18",
+            "capture_date": "2026-11-18",
+            "time": "17:11:13",
+            "src": "photos/wall2/20261118_171113.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-18",
+            "capture_date": "2026-11-18",
+            "time": "17:11:29",
+            "src": "photos/wall3/20261118_171129.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-18",
+            "capture_date": "2026-11-18",
+            "time": "17:11:42",
+            "src": "photos/wall4/20261118_171142.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-20",
+            "capture_date": "2026-11-20",
+            "time": "14:29:12",
+            "src": "photos/wall1/20261120_142912.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-20",
+            "capture_date": "2026-11-20",
+            "time": "14:29:22",
+            "src": "photos/wall2/20261120_142922.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-20",
+            "capture_date": "2026-11-20",
+            "time": "14:29:37",
+            "src": "photos/wall3/20261120_142937.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-20",
+            "capture_date": "2026-11-20",
+            "time": "14:29:54",
+            "src": "photos/wall4/20261120_142954.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-24",
+            "capture_date": "2026-11-24",
+            "time": "16:21:25",
+            "src": "photos/wall1/20261124_162125.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-24",
+            "capture_date": "2026-11-24",
+            "time": "16:21:35",
+            "src": "photos/wall2/20261124_162135.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-24",
+            "capture_date": "2026-11-24",
+            "time": "16:22:34",
+            "src": "photos/wall3/20261124_162234.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-24",
+            "capture_date": "2026-11-24",
+            "time": "16:22:22",
+            "src": "photos/wall4/20261124_162222.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-25",
+            "capture_date": "2026-11-25",
+            "time": "16:23:48",
+            "src": "photos/wall1/20261125_162348.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-25",
+            "capture_date": "2026-11-25",
+            "time": "16:24:00",
+            "src": "photos/wall2/20261125_162400.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-25",
+            "capture_date": "2026-11-25",
+            "time": "16:24:12",
+            "src": "photos/wall3/20261125_162412.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-25",
+            "capture_date": "2026-11-25",
+            "time": "16:24:27",
+            "src": "photos/wall4/20261125_162427.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-26",
+            "capture_date": "2026-11-26",
+            "time": "16:07:01",
+            "src": "photos/wall1/20261126_160701.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-26",
+            "capture_date": "2026-11-26",
+            "time": "16:07:17",
+            "src": "photos/wall2/20261126_160717.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-26",
+            "capture_date": "2026-11-26",
+            "time": "16:07:27",
+            "src": "photos/wall3/20261126_160727.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-26",
+            "capture_date": "2026-11-26",
+            "time": "16:07:38",
+            "src": "photos/wall4/20261126_160738.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-27",
+            "capture_date": "2026-11-27",
+            "time": "14:30:37",
+            "src": "photos/wall1/20261127_143037.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-27",
+            "capture_date": "2026-11-27",
+            "time": "14:30:45",
+            "src": "photos/wall2/20261127_143045.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-27",
+            "capture_date": "2026-11-27",
+            "time": "14:30:54",
+            "src": "photos/wall3/20261127_143054.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-27",
+            "capture_date": "2026-11-27",
+            "time": "14:31:03",
+            "src": "photos/wall4/20261127_143103.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-11-30",
+            "capture_date": "2026-11-30",
+            "time": "16:59:39",
+            "src": "photos/wall1/20261130_165939.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-11-30",
+            "capture_date": "2026-11-30",
+            "time": "16:59:51",
+            "src": "photos/wall2/20261130_165951.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-11-30",
+            "capture_date": "2026-11-30",
+            "time": "17:01:48",
+            "src": "photos/wall3/20261130_170148.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-11-30",
+            "capture_date": "2026-11-30",
+            "time": "17:01:31",
+            "src": "photos/wall4/20261130_170131.jpg"
+        },
+        {
+            "wall": 1,
+            "date": "2026-12-02",
+            "capture_date": "2026-12-02",
+            "time": "07:55:50",
+            "src": "photos/wall1/20261202_075550.jpg"
+        },
+        {
+            "wall": 2,
+            "date": "2026-12-02",
+            "capture_date": "2026-12-02",
+            "time": "07:55:59",
+            "src": "photos/wall2/20261202_075559.jpg"
+        },
+        {
+            "wall": 3,
+            "date": "2026-12-02",
+            "capture_date": "2026-12-02",
+            "time": "07:56:11",
+            "src": "photos/wall3/20261202_075611.jpg"
+        },
+        {
+            "wall": 4,
+            "date": "2026-12-02",
+            "capture_date": "2026-12-02",
+            "time": "07:56:21",
+            "src": "photos/wall4/20261202_075621.jpg"
+        }
+    ]
+}
