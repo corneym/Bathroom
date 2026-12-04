@@ -1,0 +1,50 @@
+
+name: Deploy Bathroom Website
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bathroom-deployment
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Configure SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/bathroom-deploy
+          printf '%s\n' "$SSH_KNOWN_HOSTS" | tr -d '\r' > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/bathroom-deploy
+          chmod 644 ~/.ssh/known_hosts
+
+      - name: Deploy website
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+        run: |
+          test -s website/index.html
+          test -s website/photos.json
+          rsync -rpc --delete-delay --chmod=D755,F644 --itemize-changes -e "ssh -i $HOME/.ssh/bathroom-deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o BatchMode=yes" website/ "$SSH_USER@$SSH_HOST:./"
+
+      - name: Verify website
+        run: |
+          curl --fail --silent --show-error https://decanoic.net/bathroom/ > /dev/null
